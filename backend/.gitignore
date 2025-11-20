@@ -1,0 +1,78 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Flask instance folder (contains local config & secrets)
+instance/
+
+# Environment / secrets
+.env
+.env.*
+secrets.json
+
+# Database files (SQLite and similar)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Logs and runtime files
+*.log
+logs/
+*.pid
+*.sock
+
+# Testing / coverage
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# Static files built by frontend tooling (if present)
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+dist/
+build/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Type checkers / caches
+.mypy_cache/
+.pyre/
+
+
+model2/
+model_backup/
+emotion_model.joblib
+label_encoder.joblib
+scaler.joblib
+model2.zip
